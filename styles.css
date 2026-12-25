@@ -1,0 +1,160 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    caret-color: transparent;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: black;
+    font-family: "Poppins", sans-serif;
+}
+
+.container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 10px 10px;
+}
+
+.menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-menu {
+    color: rgb(255, 94, 0);
+    font-size: 20px;
+}
+
+.container ul {
+    list-style:  none;
+    display: flex;
+    gap: 60px;
+}
+
+.container ul a {
+    text-decoration: none;
+    color: rgb(54, 54, 54);
+}
+
+.btn-contato {
+    text-decoration: none;
+    color: rgb(54, 54, 54);
+    padding: 3px 20px;
+    transition: 0.3s;
+}
+
+.container ul a:hover {
+    color: rgb(255, 94, 0);
+    transition: 0.3s;
+}
+
+.btn-contato:hover {
+    color: rgb(255, 255, 255);
+    background-color: rgb(255, 94, 0);
+    border-radius: 2px;
+    padding: 3px 20px;
+    box-shadow: 0px 0px 12px rgb(255, 51, 0);
+}
+
+/* ESTILOS DA MAIN */
+.Home img {
+    width: 400px;
+    max-width: 100%;
+    aspect-ratio: 1/1;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center;
+    box-shadow: 0 0 40px rgba(255, 94, 0, 0.25);
+    filter: grayscale(100%);
+    transition: 0.4s;
+}
+
+.Home img:hover {
+    filter: grayscale(0%);
+}
+
+.Home {
+    color: white;
+    display: flex;
+    justify-content: center;
+    gap:100px;
+    min-height: calc(100vh - 80px);
+    align-items: center;
+}
+
+.Text-Home {
+    line-height: 1.4;
+}
+
+.Text-Home span {
+    color: rgb(255, 94, 0);
+}
+
+.Text-Home p {
+    margin-top: 20px;
+    font-size: 18px;
+    text-indent: 1.2rem;
+    color: rgb(54, 54, 54);
+    text-align: left;
+}
+
+.Text-Home h1 {
+    font-size: 75px;
+}
+
+.btn-ver-mais {
+    display: inline-block;
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-size: 16px;
+    padding: 3px 20px;
+    margin-top: 30px;
+    background-color: rgb(255, 94, 0);
+    transition: transform 0.3s;
+   
+}
+
+.btn-ver-mais:hover {
+    border-radius: 2px;
+    padding: 3px 20px;
+    box-shadow: 0px 0px 12px rgb(255, 51, 0);
+    transform: scale(1.1);
+}
+
+/* CELULAR E TABLET EM PÉ */
+@media (max-width: 768px) {
+    
+    .menu {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .container ul {
+        gap: 24px;
+    }
+
+    .Home {
+        flex-direction: column-reverse;
+        gap: 32px;
+        min-height: auto;
+        padding: 32px 16px;
+        text-align: center;
+    }
+
+    .Home img {
+        width: 260px;
+    }
+
+    .Text-Home h1 {
+        font-size: 40px;
+    }
+
+    .Text-Home p {
+        font-size: 16px;
+        text-indent: 0;
+        text-align: center;
+    }
+}

@@ -3,6 +3,9 @@
     padding: 0;
     box-sizing: border-box;
     caret-color: transparent;
+}
+
+html{
     scroll-behavior: smooth;
 }
 
@@ -24,8 +27,16 @@ body {
 }
 
 .logo-menu {
-    color: rgb(255, 94, 0);
-    font-size: 20px;
+    height: auto;
+    width: 70px;
+    align-items: center;
+    transition: 0.3s;
+}
+
+.logo-menu:hover {
+    filter: drop-shadow(0px 0px 3px rgb(255, 51, 0));
+    transform: scale(1.1);
+    cursor: pointer;
 }
 
 .container ul {
@@ -36,12 +47,12 @@ body {
 
 .container ul a {
     text-decoration: none;
-    color: rgb(54, 54, 54);
+    color: rgb(83, 83, 83);
 }
 
 .btn-contato {
     text-decoration: none;
-    color: rgb(54, 54, 54);
+    color: rgb(83, 83, 83);
     padding: 3px 20px;
     transition: 0.3s;
 }
@@ -70,6 +81,7 @@ body {
     box-shadow: 0 0 40px rgba(255, 94, 0, 0.25);
     filter: grayscale(100%);
     transition: 0.4s;
+    animation: flutuar 5s ease-in-out infinite;
 }
 
 .Home img:hover {
@@ -83,6 +95,7 @@ body {
     gap:100px;
     min-height: calc(100vh - 80px);
     align-items: center;
+    border-bottom: rgba(83, 83, 83, 0.158) solid;
 }
 
 .Text-Home {
@@ -90,14 +103,14 @@ body {
 }
 
 .Text-Home span {
-    color: rgb(255, 94, 0);
+    color: #ff5e00;
 }
 
 .Text-Home p {
     margin-top: 20px;
     font-size: 18px;
     text-indent: 1.2rem;
-    color: rgb(54, 54, 54);
+    color: rgb(83, 83, 83);
     text-align: left;
 }
 
@@ -124,9 +137,90 @@ body {
     transform: scale(1.1);
 }
 
+/* KEYFRAMES */
+@keyframes flutuar {
+    0%, 100% {transform: translateY(0);}
+    50% {transform: translateY(-12px);}
+}
+
+/* ESTILOS DAS ESPECIALIDADES */
+.container h2 {
+    color: white;
+    text-align: center;
+    font-size: 30px;
+    margin-top: 30px;
+}
+
+.container h2 span {
+    color: rgb(255, 94, 0);
+}
+
+.especialidades.menu {
+    color: white;
+    gap: 50px;
+    margin-top: 15px;
+}
+
+.especialidades-box {
+   padding: 20px;
+   border: 2px solid transparent;
+   transition: transform 0.3s;
+}
+
+.especialidades-box:hover {
+    box-shadow: 0px 0px 12px rgb(255, 94, 0);
+    border-radius: 15px;
+    transform: scale(1.1);
+}
+
+.especialidades-box i {
+    font-size: 80px;
+}
+
+.especialidades-box h3 {
+    font-size: 20px;
+}
+
+.especialidades-box p {
+    font-size: 15px;
+    justify-content: left;
+    color: rgb(83, 83, 83);
+    transition: color 0.3s;
+}
+
+.especialidades-box:hover p {
+    color:  rgb(255, 94, 0);
+}
+/* FIM ESTILOS DAS ESPECIALIDADES */
+
+/* TABLET */
+@media (max-width: 1024px) {
+    .Home {
+        gap: 40px;
+        padding: 32px 16px;
+    }
+
+    .Home img {
+        width: 320px;
+    }
+
+    .Text-Home h1 {
+        font-size: 52px;
+    }
+
+    .especialidades.menu {
+        gap: 16px;
+        align-items: stretch;
+    }
+
+    .especialidades-box {
+        flex: 1;
+    }
+}
+/* FIM TABLET */
+
 /* CELULAR E TABLET EM PÉ */
 @media (max-width: 768px) {
-    
     .menu {
         flex-direction: column;
         gap: 16px;
@@ -140,7 +234,6 @@ body {
         flex-direction: column-reverse;
         gap: 32px;
         min-height: auto;
-        padding: 32px 16px;
         text-align: center;
     }
 
@@ -157,4 +250,25 @@ body {
         text-indent: 0;
         text-align: center;
     }
+
+    .container h2 {
+        font-size: 24px;
+    }
+
+    .especialidades.menu {
+        gap: 24px;
+        align-items: center;
+        text-align: center;
+    }
+
+    .especialidades-box {
+        flex: none;
+        width: 100%;
+        max-width: 420px;
+    }
+
+    .especialidades-box:hover {
+        transform: scale(1.02);
+    }
 }
+/* FIM CELULAR E TABLET EM PÉ */

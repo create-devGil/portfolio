@@ -31,7 +31,7 @@
                     <li><a href="#">Projetos</a></li>
                 </ul>
             </nav>
-            <a href="https://wa.me/351916702350" target="_blank" class="btn-contato">Contato</a>
+            <a href="#contato" class="btn-contato">Contato</a>
         </div>
     </header>
 
@@ -40,36 +40,65 @@
             <div class="Text-Home">
                 <h1>Olá, eu sou o <br />Gilberto Silva<span>.</span></h1>
                 <p>Construo páginas web acessíveis, responsivas e bem estruturadas com HTML5 semântico e CSS puro. Este
-                portfólio reúne meus exercícios práticos de layout, tipografia e componentes.</p>
+                    portfólio reúne meus exercícios práticos de layout, tipografia e componentes.</p>
                 <a href="#Habilidades" class="btn-ver-mais">Ver Mais &darr;</a>
             </div>
             <img src="img/gil.jpg" alt="Foto Gil">
         </section>
 
         <section class="container" id="Habilidades">
-            
+
             <h2>MINHAS <span>ESPECIALIDADES</span></h2>
             <div class="especialidades menu">
                 <div class="especialidades-box">
                     <i class="bi bi-filetype-html"></i>
                     <h3>HTML5</h3>
-                    <p>Estruturo páginas web com HTML5 semântico, criando conteúdos organizados, acessíveis e bem estruturados.</p>
+                    <p>Estruturo páginas web com HTML5 semântico, criando conteúdos organizados, acessíveis e bem
+                        estruturados.</p>
                 </div>
 
                 <div class="especialidades-box">
                     <i class="bi bi-filetype-css"></i>
                     <h3>CSS3</h3>
-                    <p>Estilizo páginas com CSS3, utilizando Flexbox, Grid e Media Queries para criar layouts modernos, organizados e responsivos.</p>
+                    <p>Estilizo páginas com CSS3, utilizando Flexbox, Grid e Media Queries para criar layouts modernos,
+                        organizados e responsivos.</p>
                 </div>
 
                 <div class="especialidades-box">
                     <i class="bi bi-filetype-js"></i>
                     <h3>JAVASCRIPT</h3>
-                    <p>Adiciono interatividade às páginas, criando funcionalidades dinâmicas e melhorando a experiência do usuário.</p>
+                    <p>Adiciono interatividade às páginas, criando funcionalidades dinâmicas e melhorando a experiência
+                        do usuário.</p>
                 </div>
             </div>
 
-        </section>
+            </section>
+
+            <section class="container contato" id="contato">
+                <h2>VAMOS TIRAR SUAS <span>DÚVIDAS?</span></h2>
+                <h3>Conte-me o que tem em mente. O primeiro passo pode ser mais simples do que imagina.</h3>
+                <form action="https://formspree.io/f/mnpvlowr" method="post" class="contato menu">
+                    <div>
+                        <label for="nome">Nome</label>
+                        <input type="text" name="nome" id="nome" placeholder="Seu nome" required>
+                    </div>
+
+                    <div>
+                        <label for="email">Email</label>
+                        <input type="email" name="email" id="email" placeholder="Seu e-mail" required>
+                    </div>
+
+                    <div>
+                        <label for="mensagem">Mensagem</label>
+                        <textarea name="mensagem" id="mensagem" placeholder="Como posso ajudar?" required></textarea>
+                    </div>
+
+                    <button class="btn-submit" type="submit">Vamos Conversar &rarr;</button>
+
+                </form>
+
+            </section>
+
     </main>
 
 

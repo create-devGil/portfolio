@@ -26,6 +26,12 @@ header {
     padding: 10px 10px;
 }
 
+header > .container,
+main.container {
+    padding-left: 5%;
+    padding-right: 5%;
+}
+
 .menu {
     display: flex;
     justify-content: space-between;
@@ -287,6 +293,52 @@ header {
 
 /* FIM ESTILOS DO FORMULÁRIO */
 
+/* ESTILOS DO BOTÃO WHATSAPP */
+
+.btn-wpp img {
+    width: 70px;
+    height: auto;
+    opacity: 15%;
+    transition: transform 0.3s ease;
+}
+
+.btn-wpp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 200;
+}
+
+.btn-wpp img:hover {
+    opacity: 100%;
+    transform: translate(-10px, -10px) scale(1.15);
+    filter: drop-shadow(0px 0px 3px rgb(0, 255, 8));
+}
+
+
+/* FIM ESTILOS DO BOTÃO WHATSAPP */
+
+/* ESTILOS DO FOOTER */
+
+.rodape {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.rodape a {
+    text-decoration: none;
+    color: #ffffff5d;
+    font-size: 15px; 
+}
+
+.rodape a:hover {
+    filter: drop-shadow(0px 0px 2px rgb(255, 255, 255));
+}
+
+/* FIM ESTILOS DO FOOTER */
+
 /* ===== 7. RESPONSIVIDADE ===== */
 
 /* Tablet */
@@ -316,6 +368,12 @@ header {
 
 /* Celular e tablet em pé */
 @media (max-width: 768px) {
+    header > .container,
+    main.container {
+        padding-left: 24px;
+        padding-right: 24px;
+    }
+
     .menu {
         flex-direction: column;
         gap: 8px;
@@ -342,6 +400,7 @@ header {
         flex-direction: column-reverse;
         gap: 32px;
         min-height: auto;
+        padding: 32px 0;
         text-align: center;
     }
 
@@ -356,12 +415,14 @@ header {
     .Text-Home p {
         font-size: 16px;
         text-indent: 0;
+        text-align: center;
     }
 
     .especialidades.menu {
         gap: 24px;
         align-items: center;
         text-align: center;
+        padding: 30px 0;
     }
 
     .especialidades-box {
@@ -370,7 +431,73 @@ header {
         max-width: 420px;
     }
 
+    /* botão do WhatsApp */
+    .btn-wpp {
+        right: 16px;
+        bottom: 16px;
+    }
+
+    .btn-wpp img {
+        width: 55px;
+    }
+
+    /* rodapé: espaço para o botão não cobrir o link */
+    .rodape {
+        padding: 0 24px;
+        margin-bottom: 100px;
+    }
+}
+
+/* Telas de toque (iPhone, iPad, Android): sem efeitos de hover.
+   Este bloco precisa ser o último do arquivo. */
+@media (hover: none) {
+    * {
+        -webkit-tap-highlight-color: transparent;
+    }
+
+    .Home img,
+    .Home img:hover {
+        filter: grayscale(0%);
+        -webkit-user-select: none;
+        user-select: none;
+        -webkit-touch-callout: none;
+    }
+
+    .logo-menu:hover {
+        filter: none;
+        transform: none;
+    }
+
+    .container ul a:hover {
+        color: rgb(150, 150, 150);
+    }
+
+    .btn-contato:hover {
+        color: rgb(150, 150, 150);
+        background-color: transparent;
+        box-shadow: none;
+    }
+
+    .btn-ver-mais:hover,
+    .btn-submit:hover,
     .especialidades-box:hover {
-        transform: scale(1.02);
+        transform: none;
+        box-shadow: none;
+    }
+
+    .especialidades-box p,
+    .especialidades-box:hover p {
+        color: rgb(150, 150, 150);
+    }
+
+    .btn-wpp img,
+    .btn-wpp img:hover {
+        opacity: 100%;
+        transform: none;
+        filter: none;
+    }
+
+    .rodape a:hover {
+        filter: none;
     }
 }

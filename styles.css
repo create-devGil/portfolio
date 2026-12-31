@@ -448,56 +448,11 @@ main.container {
     }
 }
 
-/* Telas de toque (iPhone, iPad, Android): sem efeitos de hover.
-   Este bloco precisa ser o último do arquivo. */
+/* Telas de toque */
 @media (hover: none) {
-    * {
-        -webkit-tap-highlight-color: transparent;
-    }
+    body { cursor: pointer; }
 
-    .Home img,
-    .Home img:hover {
-        filter: grayscale(0%);
-        -webkit-user-select: none;
-        user-select: none;
-        -webkit-touch-callout: none;
-    }
+    * { -webkit-tap-highlight-color: transparent; }
 
-    .logo-menu:hover {
-        filter: none;
-        transform: none;
-    }
-
-    .container ul a:hover {
-        color: rgb(150, 150, 150);
-    }
-
-    .btn-contato:hover {
-        color: rgb(150, 150, 150);
-        background-color: transparent;
-        box-shadow: none;
-    }
-
-    .btn-ver-mais:hover,
-    .btn-submit:hover,
-    .especialidades-box:hover {
-        transform: none;
-        box-shadow: none;
-    }
-
-    .especialidades-box p,
-    .especialidades-box:hover p {
-        color: rgb(150, 150, 150);
-    }
-
-    .btn-wpp img,
-    .btn-wpp img:hover {
-        opacity: 100%;
-        transform: none;
-        filter: none;
-    }
-
-    .rodape a:hover {
-        filter: none;
-    }
+    .btn-wpp img { width: 48px; }
 }
